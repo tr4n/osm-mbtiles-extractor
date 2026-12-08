@@ -1,0 +1,20 @@
+{
+  "version": 8,
+  "sources": {
+    "esri-only": {
+      "type": "raster",
+      "tiles": [
+        "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}"
+      ],
+      "tileSize": 256,
+      "maxzoom": 18,
+    }
+  },
+  "layers": [
+    {
+      "id": "esri-layer",
+      "type": "raster",
+      "source": "esri-only"
+    }
+  ]
+}
