@@ -1,0 +1,1 @@
+"version":8,"name":"Offline Vector Tiles Only","sources":{"openmaptiles":{"type":"vector","url":"https://tiles.openfreemap.org/planet"}},"layers":[{"id":"offline_tiles_anchor","type":"fill","source":"openmaptiles","source-layer":"water","paint":{"fill-color":"#000000"}}]}
